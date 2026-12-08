@@ -14,4 +14,4 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: juv-dev/workflows/.github/workflows/frontend-pull-request.yml@canary-edit
+    uses: juv-dev/workflows/.github/workflows/frontend-pull-request.yml@canary-edit2
