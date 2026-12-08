@@ -5,8 +5,12 @@ on:
     tags:
       - 'v*'
 
+permissions:
+  contents: read
+
 jobs:
-  Release:
+  release:
     name: Release
-    uses: juv-dev/workflows-frontend/.github/workflows/frontend-release.yml@main
-    secrets: inherit
+    permissions:
+      contents: write
+    uses: juv-dev/workflows/.github/workflows/release.yml@v1
