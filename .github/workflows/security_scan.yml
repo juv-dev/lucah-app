@@ -1,6 +1,8 @@
 name: Workflow Security Scan
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
   schedule:
@@ -14,4 +16,4 @@ jobs:
     name: Security
     permissions:
       contents: read
-    uses: juv-dev/workflows/.github/workflows/security-scan.yml@v1
+    uses: juv-dev/workflows/.github/workflows/security-scan.yml@canary-rc
