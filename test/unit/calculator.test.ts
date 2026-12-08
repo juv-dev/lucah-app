@@ -4,7 +4,7 @@ import {
   pickTotal,
   COOKING_RATIO,
   type PortionResult,
-} from '../src/lib/calculator';
+} from '../../src/lib/calculator';
 
 describe('calculatePortion', () => {
   it('meat: raw is greater than cooked (loses water)', () => {
